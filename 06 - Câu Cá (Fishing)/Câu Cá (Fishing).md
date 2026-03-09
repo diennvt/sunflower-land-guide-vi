@@ -1,71 +1,133 @@
 # 🎣 Câu Cá (Fishing)
 
-> 🔗 **Link**: [Fishing Wiki](https://wiki.sfl.world/en/mechanics/fishing) | [Fishing Info](https://sfl.world/info/fishing/info) | [Fishing by Bait](https://sfl.world/info/fishing/bait)
+> 🔗 **Link**: [Fishing Wiki](https://wiki.sfl.world/en/mechanics/fishing) | [Fishing Info](https://sfl.world/info/fishing/info) | [Fish by Bait](https://sfl.world/info/fishing/bait) | [Fish by Season](https://sfl.world/info/fishing/season)
 
-## Cách Câu Cá
+## Cách Câu Cá — 3 Thành Phần
 
-### 3 Thành Phần Cần Có
-1. 🎣 **Cần Câu (Rod)** - Chế tại Workbench (Wood + Stone + Coins)
-   - Dùng **1 lần** rồi hỏng (giống mọi tool khác)
-   - Kỹ năng **Reel Deal** giảm 50% phí craft
-2. 🪱 **Mồi Câu (Bait)** - Nhận từ Thùng Ủ Phân (Composters)
-   - **Earthworm** (Compost Bin) → cá cơ bản
-   - **Grub** (Turbo Composter) → cá trung cấp
-   - **Red Wiggler** (Premium Composter) → cá cao cấp
-   - **Fishing Lure** → mồi đặc biệt cho Marine Marvels
-3. 🐟 **Mồi Nhử (Chum)** (tùy chọn) - Dùng resources để tăng tỉ lệ bắt cá cụ thể
-   - Mỗi loại cá có chum ưa thích riêng
-   - ⚠️ Chum giữ nguyên cho đến khi bạn đổi - hãy chú ý!
+### 1. 🎣 Cần Câu (Fishing Rod)
+- Chế tại **Workbench** (Wood + Stone + Coins)
+- Dùng **1 lần** rồi hỏng (giống mọi tool khác)
+- Skill **Reel Deal** giảm 50% chi phí craft Rod
 
-### Quy Trình
-1. Craft Cần Câu (Rod) & chuẩn bị Mồi (Bait) + Mồi Nhử (Chum)
-2. Đến **fisher** ở góc dưới-trái đảo
+### 2. 🪱 Mồi Câu (Bait)
+Từ Thùng Ủ Phân (Composters):
+
+| Mồi | Nguồn | Cá bắt được |
+|-----|-------|------------|
+| 🪱 **Earthworm** | Compost Bin | Cá cơ bản (Basic) |
+| 🐛 **Grub** | Turbo Composter | Cá trung cấp (Advanced) |
+| 🔴 **Red Wiggler** | Premium Composter | Cá cao cấp (Expert) |
+| 🎯 **Fishing Lure** | Đặc biệt | Marine Marvels |
+
+### 3. 🐟 Mồi Nhử (Chum) — tùy chọn
+- Dùng resources (crops, fruits...) để **tăng tỉ lệ** bắt cá cụ thể
+- ⚠️ Chum **giữ nguyên** cho đến khi bạn đổi — hãy chú ý!
+- Mỗi loại cá có chum ưa thích riêng
+
+---
+
+## 🔄 Quy Trình Câu Cá
+
+1. Craft **Rod** + chuẩn bị **Bait** + **Chum** (tùy chọn)
+2. Đến **Fisher** (góc dưới-trái đảo)
 3. **Thả câu (Cast)** → đợi → nhấn **Thu câu (Reel)** → xem kết quả
 
-## Giới Hạn Câu Cá
+---
 
-- Có giới hạn số **reels/ngày** (hiển thị trên UI)
-- Tăng bằng Kỹ Năng (Skills):
-  - **Fisherman's 5 Fold**: +5 reels
-  - **Fisherman's 10 Fold**: +10 reels
-  - **More with Less**: +15 reels (nhưng -1 worm từ composters)
-- Hết reels? Mua thêm **5 reels = 10 Đá Quý (Gems)**
+## 📊 Giới Hạn Câu Cá (Reel Limits)
 
-## 🔥 Câu Chắc 100% (Guaranteed Catch)
+| Mặc định | Skill | Thêm |
+|----------|-------|------|
+| X reels/ngày | **Fisherman's 5 Fold** | +5 reels |
+| | **Fisherman's 10 Fold** | +10 reels |
+| | **More with Less** | +15 reels (nhưng -1 worm từ composters) |
+| Hết reels? | Mua thêm | **5 reels = 10 Gems** |
 
-| Cá | Combo (Mồi + Mồi Nhử) |
-|-----|---------------------|
-| **Anchovy** | Earthworm + Carrot HOẶC Earthworm + Egg |
-| **Tuna** | Grub + Orange HOẶC Grub + Mushroom |
-| **Red Snapper** | Red Wiggler + Apple HOẶC Red Wiggler + Honey |
+---
 
-> ⭐ **3 loại cá này được yêu cầu nhiều nhất** cho Giao Hàng (Deliveries) & Nấu Ăn (Cooking) → **HÃY NHỚ** các combo này!
+## 🐠 Phân Loại Cá (Fish Types)
 
-## Thả Nhiều Câu (Multi-cast) - VIP
-- Nếu có **VIP status**, có thể thả nhiều Rod cùng lúc
-- Cùng Bait & Chum cho mỗi lần cast
+Cá chia thành các nhóm trong **Codex**:
+
+| Nhóm | Mô tả |
+|------|-------|
+| **Basic** | Cá cơ bản, bắt bằng Earthworm |
+| **Advanced** | Cá nâng cao, bắt bằng Grub |
+| **Expert** | Cá cao cấp, bắt bằng Red Wiggler |
+| **Marine Marvels** | Cá cực hiếm — cần Fishing Lure + mini-game riêng |
+| **Chapter Fish** | Cá theo Chapter hiện tại — có boost đặc biệt |
+
+- Skills nhóm **Fishy** tăng cơ hội nhận thêm cá khi bắt theo category
+- **Marine Marvels** hiếm đến mức có thể **đặt trên farm** để trưng bày!
+- **Chapter Fish** chỉ có trong Chapter hiện tại, nhưng trade được trên Marketplace
+
+---
+
+## 🏭 Chợ Cá (Fish Market) — QUAN TRỌNG!
+
+> ⭐ **Đây là hệ thống mới** thay thế bait+chum guaranteed catch cũ
+
+### Cách Hoạt Động
+1. Đặt **Fish Market** building trên farm
+2. Đưa cá + giáp xác vào → chế biến thành **4 loại fish products**
+3. Fish products dùng để:
+   - 🍳 **Nấu ăn** tại Kitchen/Firepit (nấu **NGAY LẬP TỨC**!)
+   - 🎯 **Câu chắc 100%** (Guaranteed Catch) — xem bên dưới
+
+### Lưu Ý Quan Trọng
+- ❌ **KHÔNG** ăn cá sống — luôn luôn chế biến trước (trừ khi Weekly Chore yêu cầu)
+- ✅ Cá nấu thành recipes **luôn cho nhiều XP hơn** ăn cá sống
+- ✅ Fish products thay đổi theo **Season** (mỗi 7 ngày)
+- ✅ VIP players: nấu fish recipe **song song** với food đang nấu (nếu còn slot)
+- Skill **Fishy Feast** tăng XP cho cá ăn trực tiếp VÀ foods từ cá
+- Xem recipes: [sfl.world/info/fishing/info#FISH_MARKET_RECIPES](https://sfl.world/info/fishing/info#FISH_MARKET_RECIPES)
+
+---
+
+## 🎯 Câu Chắc 100% (Guaranteed Catch) — HỆ THỐNG MỚI
+
+> Thay vì dùng Bait + Chum combo, bây giờ dùng **Fish Products làm Bait**!
+
+### Cách Thực Hiện
+1. Chế biến cá tại **Fish Market** → nhận **fish products**
+2. Khi câu cá, chọn **fish product** làm Bait (thay vì worm)
+3. Chọn **chính xác loại cá** muốn bắt → 100% thành công!
+
+### Ưu Điểm
+- ✅ Bắt được cá **BẤT KỲ MÙA NÀO** (không bị giới hạn Season!)
+- ✅ Hoàn thành deliveries dễ dàng hơn
+- ✅ Mở achievements category nhanh hơn
+- ❌ Không dùng được Chum khi dùng fish product
+- ✅ VIP multi-cast hoạt động, nhưng phải chọn **cùng 1 loại cá**
+
+📋 Danh sách guaranteed catch: [sfl.world/info/fishing/info#FISH_MARKET_GUARANTEED](https://sfl.world/info/fishing/info#FISH_MARKET_GUARANTEED)
+
+---
+
+## 🦀 Giáp Xác (Crustaceans)
+- Bắt riêng, **không dùng Rod** thông thường
+- Dùng **traps** (bẫy) — xem hướng dẫn riêng
+- Cũng dùng được cho Fish Market!
+
+## 🗺️ Marine Marvel Maps
+- Bản đồ đặc biệt dẫn đến **cá mega-hiếm**
+- Có **mini-game riêng** (Marvel Minigame) khi bắt
+- Marine Marvels và Anchovy/Tuna/Red Snapper câu được **quanh năm**
+
+## 🐟 Lễ Hội Cá (Fish Frenzy)
+- Sự kiện thời tiết đặc biệt → tăng cơ hội câu cá, giảm chi phí
+- ⭐ Nên **tập trung câu mạnh** trong sự kiện này!
+
+---
+
+## 🎮 Thả Nhiều Câu (Multi-cast) — VIP Only
+- Thả **nhiều Rod cùng lúc** (cùng Bait & Chum)
 - Tất cả buffs & bonuses tự động áp dụng
+- Với fish product bait: phải chọn **cùng 1 loại cá** cho mỗi cast
 
-## Loại Cá Đặc Biệt
+---
 
-### Cá Theo Mùa (Fish Types)
-- Cá thay đổi theo **Mùa (Season)** (mỗi 7 ngày)
-- Anchovy, Tuna, Red Snapper + Marine Marvels câu được **quanh năm**
-- Link tra cứu: [Fishing by Season](https://sfl.world/info/fishing/season)
-
-### 🦀 Giáp Xác (Crustaceans)
-- Bắt riêng, không dùng Rod thông thường
-
-### 🗺️ Bản Đồ Cá Hiếm (Marine Marvel Maps)
-- Bản đồ đặc biệt dẫn đến cá hiếm
-- Có mini-game riêng khi bắt Marine Marvels
-
-### 🐟 Lễ Hội Cá (Fish Frenzy)
-- Sự kiện thời tiết đặc biệt
-- Tăng cơ hội câu cá, giảm chi phí
-- Nên tập trung câu cá mạnh trong sự kiện này
-
-## Cá Dùng Để Làm Gì?
-- 🍳 **Nấu Ăn (Cooking)** - Dùng làm nguyên liệu nấu ăn (Fish Market)
-- 📦 **Giao Hàng (Deliveries)** - NPC yêu cầu cá trong đơn hàng
-- 💰 **Giao Dịch (Trading)** - Bán trên Marketplace
+## 🏆 Thành Tựu Câu Cá (Fishing Achievements)
+- Kiểm tra trong **Codex** — nhiều achievements ẩn
+- **Không có thông báo** khi unlock → kiểm tra thường xuyên!
+- Phần thưởng: items, badges, boosts
